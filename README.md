@@ -1,1 +1,0 @@
-# luqma_project
